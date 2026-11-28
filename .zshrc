@@ -142,4 +142,4 @@ source $HOME/.secrets
 unsetopt inc_append_history
 unsetopt share_history
 
-export PATH="$HOME/.ana/bin:$PATH"
+export PATH="$GOPATH/bin:$HOME/.ana/bin:$PATH"
