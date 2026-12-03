@@ -1,6 +1,7 @@
 [user]
 	name = Robert Myers
 	email = rmyers@anaconda.com
+	signingkey = /Users/rmyers/.ssh/id_ed25519
 [push]
 	default = simple
 [alias]
@@ -22,3 +23,12 @@
     editor = vi
 [safe]
 	directory = *
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[tag]
+	gpgsign = true
+[gpg "ssh"]
+	allowedSignersFile = /Users/rmyers/.ssh/allowed_signers
+	defaultKeyFile = /Users/rmyers/.ssh/id_ed25519
