@@ -66,13 +66,14 @@ ZSH_THEME="robbyrussell"
 # ZSH_CUSTOM=/path/to/new-custom-folder
 
 zstyle :omz:plugins:ssh-agent identities id_rsa
+zstyle :omz:plugins:ssh-agent lazy yes
 
 # Which plugins would you like to load?
 # Standard plugins can be found in $ZSH/plugins/
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git python ssh-agent)
+plugins=(git python ssh-agent golang)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -138,8 +139,16 @@ export NVM_DIR="$HOME/.nvm"
 # Secret Management
 source $HOME/.secrets
 
+# Local Bin DIR
+export PATH=$HOME/.local/bin:$PATH
+
+# Golang
+export GOPATH=$HOME/go
+export PATH=$PATH:$GOPATH/bin
+
 # Fix tab history
 unsetopt inc_append_history
 unsetopt share_history
 
-export PATH="$GOPATH/bin:$HOME/.ana/bin:$PATH"
+# ANA
+export PATH=$HOME/.ana/bin:$PATH
