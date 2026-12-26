@@ -32,3 +32,9 @@
 [gpg "ssh"]
 	allowedSignersFile = /Users/rmyers/.ssh/allowed_signers
 	defaultKeyFile = /Users/rmyers/.ssh/id_ed25519
+[credential "https://github.com"]
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[url "https://github.com/"]
+	insteadOf = git@github.com:

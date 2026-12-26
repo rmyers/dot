@@ -108,15 +108,6 @@ function findport() {
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
-# TODO(rmyers): figure this out
-# alias ecr-login="aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 811078382625.dkr.ecr.us-east-1.amazonaws.com"
-
-# Golang
-export GOPATH=$HOME/go
-
-# AWS
-export AWS_PROFILE=ReadOnlyAccess-811078382625
-
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
 __conda_setup="$('/opt/miniconda3/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
