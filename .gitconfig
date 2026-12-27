@@ -10,7 +10,7 @@
 	dff = diff --color --color-words
 	current-branch = rev-parse --abbrev-ref HEAD
 	graph = log --graph --decorate --oneline --branches
-	l = log
+	l = log --show-signature
 	co = checkout
 	ci = commit
 [color]
